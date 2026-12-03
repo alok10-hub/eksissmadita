@@ -158,8 +158,8 @@
         }
 
         const apiUrl = String(URL_WEB_APP_GAS || '').trim();
-        if (!apiUrl || apiUrl === 'TEMPEL URL SHEET DISINI' || apiUrl.indexOf('http') !== 0) {
-          reject(new Error('Silakan tempel URL Web App Google Apps Script pada bagian "TEMPEL URL SHEET DISINI" di index.html!'));
+        if (!apiUrl || apiUrl === 'https://script.google.com/macros/s/AKfycbySMcXMJJeNnvIUr7hUJXWDk_YPBbHxQNy1BGAWCCFbcKUsmO9TAS2JrEPiAvDDY8B-/exec' || apiUrl.indexOf('http') !== 0) {
+          reject(new Error('Silakan tempel URL Web App Google Apps Script pada bagian "https://script.google.com/macros/s/AKfycbySMcXMJJeNnvIUr7hUJXWDk_YPBbHxQNy1BGAWCCFbcKUsmO9TAS2JrEPiAvDDY8B-/exec" di index.html!'));
           return;
         }
 
